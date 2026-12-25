@@ -12,8 +12,19 @@ This project was forked from `PE5PVB/TEF66868.ESP32`.
 
 ## How to Flash the RT-880X Firmware
 
-1. **Connect the radio.** Use a USB-C data cable to connect the RT-880X to your computer. Open Windows **Device Manager** and note the new COM port number. If no new port appears, install the **CH430N driver** and check again.
-2. **Enter flashing mode.** With the radio off, press and hold the **BOOT** button on the right side of the radio, then briefly press **POWER**.
-3. **Run the flashing script.** Download and extract the RT-880X firmware package. Run `flash.bat` and enter the COM port number you noted in step 1.
-4. **Restart the radio.** Wait for flashing to finish, then restart the RT-880X.
+### 1. Enter flashing mode
+
+1. Set the radio's power switch to **ON**. If the radio is on, press the **POWER** button on the right side to turn it off. Leave the power switch in the **ON** position.
+2. Connect the radio to your computer with a USB data cable.
+3. Press and hold the **ESP32 BOOT** button on the right side of the radio. While holding it, press **POWER** to turn the radio on. You can then release **ESP32 BOOT**.
+4. In Windows, right-click the **Start** button and select **Device Manager**. Expand **Ports (COM & LPT)** and note the new COM port, such as **COM4**. If no new port appears, check the USB connection and repeat the steps to enter flashing mode.
+
+### 2. Open the flashing script
+
+In the extracted firmware folder, find `production_flash_full.bat` or `flash.bat`, whichever is included in your firmware package, and double-click it.
+
+### 3. Enter the COM port and start flashing
+
+When the script asks for the COM port, enter the number shown in Device Manager. For example, if the port is **COM4**, type `4` and press **Enter** to start flashing. Wait for flashing to finish before disconnecting the USB cable.
+
 <img width="2000" height="2000" alt="01_产品主图" src="https://github.com/user-attachments/assets/391c37bb-505e-4f51-a295-b5aca51eeb4e" />
