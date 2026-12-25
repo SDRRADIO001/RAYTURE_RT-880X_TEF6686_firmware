@@ -2,6 +2,8 @@
 
 This directory contains the official firmware for the RAYTEURE RT-880X radio.
 
+https://github.com/SDRRADIO001/TEF6686_ESP32
+
 ## Firmware Download
 
 | Version | Package |
