@@ -1,10 +1,18 @@
-TEF6686 RT-880X Radio
-RAYTEURE RT-880X is a high-sensitivity radio receiver based on NXP TEF6686 chip.
-Open source code link:
-https://github.com/SDRRADIO001/TEF6686_ESP32
-Note: Forked from PE5PVB/TEF66868.ESP32, due to hardware changes, PE5PVB/TEF66868.ESP32 version is not applicable to the current device
-RT-880X burning process:
-1. Connect the wireless radio to the computer using the TYPC-C data cable, and a new serial port number will be displayed in the Device Manager. If not, please install the CH430N driver.
-2. Press and hold the BOOT button on the right side of the radio, then briefly press POWER to turn on the radio and enter BOOT burning mode.
-3. Download and decompress the firmware, execute the flash.bat script, and enter the corresponding serial port number to start burning.
-4. Wait for the burning to end, then restart the radio.
+# TEF6686 RT-880X Radio
+
+The RAYTEURE RT-880X is a high-sensitivity radio receiver based on the NXP TEF6686 chip.
+
+## Source Code
+
+[View the RT-880X source code on GitHub](https://github.com/SDRRADIO001/TEF6686_ESP32)
+
+This project was forked from `PE5PVB/TEF66868.ESP32`.
+
+> **Compatibility warning:** The RT-880X uses different hardware. Do not flash firmware from the upstream project onto the RT-880X.
+
+## How to Flash the RT-880X Firmware
+
+1. **Connect the radio.** Use a USB-C data cable to connect the RT-880X to your computer. Open Windows **Device Manager** and note the new COM port number. If no new port appears, install the **CH430N driver** and check again.
+2. **Enter flashing mode.** With the radio off, press and hold the **BOOT** button on the right side of the radio, then briefly press **POWER**.
+3. **Run the flashing script.** Download and extract the RT-880X firmware package. Run `flash.bat` and enter the COM port number you noted in step 1.
+4. **Restart the radio.** Wait for flashing to finish, then restart the RT-880X.
