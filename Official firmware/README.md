@@ -8,7 +8,7 @@ https://github.com/SDRRADIO001/TEF6686_ESP32
 
 | Version | Package |
 | --- | --- |
-| V0.1.0 | [RT-880X_TEF6686_Official_Firmware-V0.1.0.zip](./TEF6686_ESP32-RT880X-V0.1.0.zip) |
+| V0.1.0 | [RT-880X_TEF6686_Official_Firmware-V0.1.0.zip](./RT-880X_TEF6686_Official_Firmware-V0.1.0.zip) |
 
 ## Installation
 
