@@ -6,7 +6,7 @@ This directory contains the factory firmware for the RAYTEURE RT-880X radio. Use
 
 | Version | Package |
 | --- | --- |
-| Factory V2.21.0 | [RT-880X Original Firmware-V2.21.0.zip](./RT-880X Original Firmware-V2.21.0.zip) |
+| Factory V2.21.0 | [RT-880X Original Firmware-V2.21.0.zip](./RT-880X%20Original%20Firmware-V2.21.0.zip) |
 
 ## Installation
 
@@ -18,4 +18,3 @@ Download and extract the ZIP package, then follow the [RT-880X flashing instruct
 
 - [RT-880X official firmware](../Official%20firmware/README.md)
 - [RT-880X user manuals](../instructions/README.md)
-
